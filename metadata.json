@@ -1,0 +1,6 @@
+{
+  "name": "Suivi Marchés Démo",
+  "description": "Application autonome 100 % fictive de suivi de marchés de travaux (Room + DataStore, hors ligne, mode clair uniquement).",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

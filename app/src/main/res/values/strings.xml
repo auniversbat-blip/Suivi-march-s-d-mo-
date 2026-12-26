@@ -1,0 +1,106 @@
+<resources>
+    <string name="app_name">Suivi Marchés Démo</string>
+    <string name="app_subtitle_demo">Application fictive · 100 % hors ligne</string>
+
+    <!-- Navigation -->
+    <string name="nav_dashboard">Tableau de bord</string>
+    <string name="nav_dashboard_short">Accueil</string>
+    <string name="nav_markets">Marchés</string>
+    <string name="nav_report">Rapport</string>
+    <string name="nav_settings">Paramètres</string>
+
+    <!-- Dashboard -->
+    <string name="dashboard_title">Tableau de bord</string>
+    <string name="dashboard_badge_demo">DÉMO FICTIVE</string>
+    <string name="kpi_total_markets">Marchés suivis</string>
+    <string name="kpi_avg_progress">Avancement moyen</string>
+    <string name="kpi_completed">Marchés achevés</string>
+    <string name="kpi_overdue">Marchés en retard</string>
+    <string name="dashboard_budget_title">Budget total engagé</string>
+    <string name="dashboard_distribution_title">Répartition par statut</string>
+    <string name="dashboard_alerts_title">Marchés nécessitant un suivi</string>
+    <string name="dashboard_no_overdue">Aucun marché en retard à la date de référence.</string>
+    <string name="dashboard_see_all">Voir tous</string>
+    <string name="dashboard_ref_date">Date de réf. : %1$s</string>
+
+    <!-- Statuses & Filters -->
+    <string name="filter_all">Tous</string>
+    <string name="filter_in_progress">En cours</string>
+    <string name="filter_completed">Achevés</string>
+    <string name="filter_overdue">En retard</string>
+    <string name="status_completed">Achevé</string>
+    <string name="status_in_progress">En cours</string>
+    <string name="status_overdue_days">Retard %1$d j</string>
+    <string name="checklist_progress">%1$d/8</string>
+
+    <!-- List Screen -->
+    <string name="markets_title">Marchés de travaux</string>
+    <string name="search_placeholder">Rechercher réf., commune, entreprise…</string>
+    <string name="clear_search">Effacer la recherche</string>
+    <string name="new_market">Nouveau marché</string>
+    <string name="empty_search_title">Aucun marché trouvé</string>
+    <string name="empty_search_desc">Essayez un autre mot-clé ou changez le filtre actif.</string>
+    <string name="results_count">%1$d marché(s) affiché(s)</string>
+
+    <!-- Detail / Editor Screen -->
+    <string name="detail_title_edit">Fiche marché</string>
+    <string name="detail_title_new">Nouveau marché</string>
+    <string name="back">Retour</string>
+    <string name="section_general_info">Informations générales</string>
+    <string name="section_planning">Délais et avancement</string>
+    <string name="section_checklist">Checklist du dossier</string>
+    <string name="field_reference">Référence</string>
+    <string name="field_commune">Commune</string>
+    <string name="field_entreprise">Entreprise</string>
+    <string name="field_objet">Objet du marché</string>
+    <string name="field_montant">Montant (DH)</string>
+    <string name="field_date_os">Date OS (JJ/MM/AAAA)</string>
+    <string name="field_delai_mois">Délai (mois)</string>
+    <string name="field_expiration_auto">Date d\'expiration (calculée automatiquement)</string>
+    <string name="field_avancement">Avancement (%)</string>
+    <string name="pick_date">Choisir une date</string>
+    <string name="action_save">Enregistrer</string>
+    <string name="action_delete">Supprimer</string>
+    <string name="action_cancel">Annuler</string>
+    <string name="action_confirm">Confirmer</string>
+    <string name="delete_dialog_title">Supprimer ce marché ?</string>
+    <string name="delete_dialog_message">Le marché %1$s et sa checklist de 8 pièces seront définitivement supprimés de l\'appareil.</string>
+    <string name="checklist_received">Reçue</string>
+    <string name="checklist_missing">Manquante</string>
+    <string name="checklist_na">N/A</string>
+    <string name="msg_saved">Marché enregistré avec succès.</string>
+    <string name="msg_deleted">Marché supprimé.</string>
+    <string name="msg_validation_error">Veuillez renseigner les champs obligatoires avec des valeurs valides.</string>
+    <string name="msg_date_error">Format de date invalide (attendu : JJ/MM/AAAA).</string>
+
+    <!-- Report Screen -->
+    <string name="report_title">Rapport hebdomadaire</string>
+    <string name="report_header_subtitle">Synthèse de suivi des marchés de travaux (Démo fictive)</string>
+    <string name="report_share_pdf">Partager PDF</string>
+    <string name="report_share_text">Partager texte</string>
+    <string name="report_print">Imprimer</string>
+    <string name="report_totals">Totaux vérifiés</string>
+    <string name="report_share_subject">Rapport hebdomadaire - Suivi Marchés Démo</string>
+    <string name="report_pdf_error">Impossible de générer le PDF.</string>
+    <string name="report_print_job">Rapport_Suivi_Marches_Demo</string>
+
+    <!-- Settings Screen -->
+    <string name="settings_title">Paramètres</string>
+    <string name="settings_demo_section">Données de démonstration</string>
+    <string name="settings_ref_date_title">Date de référence du suivi</string>
+    <string name="settings_ref_date_desc">Utilisée pour calculer les badges « Retard X j ». Par défaut : 15/06/2099 afin de correspondre aux marchés fictifs 2098–2099.</string>
+    <string name="settings_restore_ref_date">Restaurer 15/06/2099</string>
+    <string name="settings_reset_demo">Réinitialiser la démo</string>
+    <string name="settings_reset_desc">Restaure exactement les 6 marchés fictifs et leurs checklists d\'origine.</string>
+    <string name="reset_dialog_title">Réinitialiser la démo ?</string>
+    <string name="reset_dialog_message">Toutes vos modifications et ajouts seront remplacés par les 6 marchés fictifs d\'origine.</string>
+    <string name="msg_reset_done">Données de démonstration réinitialisées (6 marchés).</string>
+    <string name="settings_report_section">En-tête du rapport</string>
+    <string name="settings_org_label">Intitulé d\'organisation (fictif)</string>
+    <string name="settings_author_label">Rédacteur / Service (fictif)</string>
+    <string name="settings_save_prefs">Enregistrer les préférences</string>
+    <string name="msg_prefs_saved">Préférences enregistrées.</string>
+    <string name="settings_about_section">À propos</string>
+    <string name="settings_offline_info">Fonctionnement 100 % local et autonome. Aucun serveur, aucun réseau, aucune clé API, aucun compte utilisateur. Stockage via Room et DataStore.</string>
+    <string name="settings_theme_info">Mode clair uniquement (palette bleu marine, cyan et orange).</string>
+</resources>
